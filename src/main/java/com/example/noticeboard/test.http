@@ -1,0 +1,23 @@
+### CREATE NOTICE
+POST http://localhost:8081/notices
+Content-Type: application/json
+
+{
+  "title": "Exam Notice",
+  "description": "End semester exam tomorrow"
+}
+
+### GET ALL NOTICES
+GET http://localhost:8081/notices
+
+### UPDATE NOTICE
+PUT http://localhost:8081/notices/1
+Content-Type: application/json
+
+{
+  "title": "Updated Notice",
+  "description": "Exam postponed"
+}
+
+### DELETE NOTICE
+DELETE http://localhost:8081/notices/1
